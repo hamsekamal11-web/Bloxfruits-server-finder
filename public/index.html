@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080d19" />
+  <title>SeaWatch — Blox Fruits Radar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="ambient"></div>
+  <header class="topbar"><a class="brand" href="#top"><span class="brand-icon">◉</span><span>SEA<span class="accent">WATCH</span></span></a><span class="live-label"><i></i> COMMUNITY RADAR</span></header>
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> BLOX FRUITS FIELD INTELLIGENCE</div>
+      <h1>Catch the moment.<br><em>Find your next hunt.</em></h1>
+      <p class="intro">Track the full moon and search public servers for a place to start your Indra hunt. Live boss status is confirmed by players, not read from Roblox.</p>
+      <div class="status-strip"><span class="pulse"></span><span id="updated">RADAR READY</span><span class="divider">/</span><span>THIRD SEA TARGET</span></div>
+    </section>
+
+    <section class="cards">
+      <article class="panel moon-panel">
+        <div class="panel-head"><span class="icon">☾</span><div><div class="kicker">LUNAR WATCH</div><h2>Full Moon</h2></div><span class="tag tag-muted">CHECK IN GAME</span></div>
+        <div class="moon-display"><div class="moon">◕</div><div><div class="big-status">No live signal</div><div class="sub-status">Moon phase is not available from Roblox’s public server API.</div></div></div>
+        <div class="callout"><b>Spot it in game</b><span>Watch for “The light of a full moon peaks through the clouds.” The full moon lasts for one night.</span></div>
+        <div class="panel-foot"><span class="foot-dot"></span> SERVER-SPECIFIC · CHECK YOUR GAME</div>
+      </article>
+
+      <article class="panel indra-panel">
+        <div class="panel-head"><span class="icon red">✦</span><div><div class="kicker">BOSS WATCH</div><h2>rip_indra</h2></div><span class="tag tag-red">PLAYER REPORTS</span></div>
+        <div class="boss-state"><div class="boss-mark">?</div><div><div class="big-status">Status unknown</div><div class="sub-status">Roblox doesn’t publish live boss status. Check reports or verify in-game.</div></div></div>
+        <button class="primary-button" id="reportBtn">＋ &nbsp; I found Indra alive</button>
+        <div id="reportMessage" class="report-message" aria-live="polite"></div>
+        <div class="panel-foot"><span class="foot-dot red-dot"></span> COMMUNITY REPORT · NOT GAME VERIFIED</div>
+      </article>
+    </section>
+
+    <section class="server-section">
+      <div class="section-title"><div><div class="kicker">PUBLIC SERVER BROWSER</div><h2>Pick a server to check</h2></div><button class="refresh" id="refreshBtn">↻ <span>Refresh servers</span></button></div>
+      <div class="notice"><span>i</span><p>This lists public server player counts only. It cannot detect full moons or Indra, and joining a server happens on Roblox.</p></div>
+      <div class="server-header"><span>SERVER</span><span>PLAYERS</span><span>PING</span><span></span></div>
+      <div id="servers" class="server-list"><div class="loading"><span class="spinner"></span> Requesting public servers…</div></div>
+      <button class="load-more" id="moreBtn" hidden>Load more servers <span>↓</span></button>
+      <p class="api-note">Public server data provided by Roblox · refreshed on request</p>
+    </section>
+
+    <section class="guide">
+      <div class="guide-heading"><div class="kicker">INDRA CHECKLIST</div><h2>Ready to summon?</h2><p>rip_indra is summoned at Castle on the Sea in the Third Sea.</p></div>
+      <div class="steps"><div><span>01</span><b>Get a God’s Chalice</b><small>Elite Pirates, the Gravestone, or a chest.</small></div><div><span>02</span><b>Activate the 3 aura buttons</b><small>Snow White, Pure Red, and Winter Sky.</small></div><div><span>03</span><b>Place the Chalice</b><small>Use the pedestal by Castle on the Sea entrance.</small></div></div>
+    </section>
+  </main>
+  <footer><span>SEA<span class="accent">WATCH</span></span><span>Unofficial fan-made tool · Not affiliated with Roblox or Blox Fruits</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
